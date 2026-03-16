@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "mindwave-server",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "e0d8ef11-6a10-4004-99c0-25896349979d",
+			"database_name": "mindwave-db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
